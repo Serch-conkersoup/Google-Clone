@@ -1,0 +1,42 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5; /* gris humo */
+    margin: 0;
+
+    display: flex;
+    justify-content: center; /* centra horizontal */
+    align-items: center; /* centra vertical */
+    height: 100vh; /* ocupa toda la pantalla */
+}
+
+.container{
+    text-align: center;
+}
+
+.logo{
+    font-size: 60px;
+    color: #4285f4;
+    margin-bottom: 30px;
+}
+
+input{
+    width: 420px;
+    height: 40px;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    padding-left: 15px;
+    font-size: 16px;
+}
+
+button{
+    padding: 10px 18px;
+    margin: 10px 5px;
+    border: none;
+    background: #eaeaea;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #dcdcdc;
+}
